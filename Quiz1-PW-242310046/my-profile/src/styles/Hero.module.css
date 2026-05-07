@@ -1,0 +1,78 @@
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, #111 0%, #050505 100%);
+  position: relative;
+}
+
+.content {
+  text-align: center;
+  z-index: 2;
+}
+
+.title {
+  font-size: 4rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.highlight {
+  color: #00f2ff;
+  text-shadow: 0 0 20px rgba(0, 242, 255, 0.6);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #888;
+  margin-bottom: 30px;
+}
+
+.primaryBtn {
+  background: transparent;
+  border: 1px solid #00f2ff;
+  color: #00f2ff;
+  padding: 15px 40px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primaryBtn:hover {
+  background: #00f2ff;
+  color: #000;
+  box-shadow: 0 0 30px rgba(0, 242, 255, 0.5);
+}
+
+.primaryBtn {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.primaryBtn:hover {
+  letter-spacing: 2px;
+  transform: scale(1.05);
+}
+
+.primaryBtn:active {
+  transform: scale(0.95);
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 8vw, 4rem); 
+  text-align: center;
+  width: 100%;
+  padding: 0 10px;
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+}

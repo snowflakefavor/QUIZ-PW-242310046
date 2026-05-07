@@ -1,0 +1,85 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  transition: all 0.4s ease;
+  z-index: 1000;
+}
+
+.scrolled {
+  background: rgba(10, 10, 10, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 15px 50px;
+  border-bottom: 1px solid rgba(0, 242, 255, 0.2);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: #00f2ff;
+}
+
+.navLinks {
+  display: flex;
+  gap: 30px;
+}
+
+.navLinks a:hover {
+  color: #00f2ff;
+  text-shadow: 0 0 10px #00f2ff;
+}
+
+.cta {
+  background: #00f2ff;
+  color: #000;
+  border: none;
+  padding: 8px 20px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #00f2ff;
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  .navLinks {
+    display: none; 
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: #0a0a0a;
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .navLinks.active {
+    display: flex;
+  }
+
+  .navActive { right: 0; }
+  .hamburger { display: flex; }
+  .cta { display: none; } 
+  .barOpen { transform: rotate(45deg) translate(5px, 6px); }
+  .barHide { opacity: 0; }
+  .barOpen2 { transform: rotate(-45deg) translate(5px, -6px); }
+}
